@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-hm-7/static/css/main.f855e6bc.css",
+    "main.js": "/react-hm-7/static/js/main.94a6f11f.js",
+    "index.html": "/react-hm-7/index.html",
+    "main.f855e6bc.css.map": "/react-hm-7/static/css/main.f855e6bc.css.map",
+    "main.94a6f11f.js.map": "/react-hm-7/static/js/main.94a6f11f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.94a6f11f.js"
+  ]
+}
